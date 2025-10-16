@@ -24,8 +24,7 @@ section {
     line-height: 2em;
     font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif, Geneva, Tahoma, sans-serif;
     font-style: italic;
-    font-size: large;
-    font-size: 3vw;
+    font-size: 4.0vh;
     
 }
 
@@ -42,6 +41,7 @@ section.imagem {
 
 section.imagem > p {
     color: white;
+    font-weight: bolder;
     
 }
 
